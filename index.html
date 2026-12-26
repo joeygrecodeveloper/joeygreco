@@ -317,7 +317,7 @@
     });
 
     const initial = location.hash.slice(1);
-    load(initial in projects ? initial : 'notesApp');
+    load(initial in projects ? initial : links[0].dataset.project);
 
     const sidebar = document.getElementById('sidebar');
     const backdrop = document.getElementById('sidebar-backdrop');
